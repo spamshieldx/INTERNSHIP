@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #eef2ff;
+}
+
+/* Container now spans full width and pins content to left */
+.inbox-container {
+  width: 100%;
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* 👈 Force left alignment */
+  box-sizing: border-box;
+}
+
+/* Title pinned left */
+.title {
+  font-size: 2rem;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* Analyze button pinned left */
+.analyze-btn {
+  padding: 12px 24px;
+  background: linear-gradient(to right, #60a5fa, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 25px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.analyze-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Section titles pinned left */
+.section-title {
+  font-size: 1.5rem;
+  color: #2563eb;
+  margin: 20px 0 15px 0;
+  text-align: left;
+  width: 100%;
+}
+
+/* Emails grid pinned left */
+.email-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 350px));
+  gap: 15px;
+  justify-content: start; /* 👈 Start from left edge */
+  width: 100%;
+}
+
+/* Email card styling */
+.email-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.email-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.email-subject {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+.email-from {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 8px;
+}
+.email-body {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Nav buttons pinned left */
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.nav-btn:hover {
+  background: #2563eb;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .inbox-container {
+    padding: 20px;
+    align-items: right; /* Center on mobile for better look */
+  }
+  .title,
+  .section-title {
+    text-align: right;
+  }
+  .email-grid {
+    justify-content: right;
+  }
+}
+.nav-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-left: 10px; /* spacing between buttons */
+}
+.download-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: linear-gradient(to right, #60a5fa, #2563eb);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+.download-btn:hover {
+  opacity: 0.9;
+}
+
+

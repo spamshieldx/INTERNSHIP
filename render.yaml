@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: spam-email-detector
+    runtime: python
+    buildCommand: "cd email_filter_project && pip install -r requirements.txt && cd ../spam-email-detector && npm install && npm run build"
+    startCommand: "cd email_filter_project && python run.py"
+    envVars:
+      - key: FLASK_ENV
+        value: production
