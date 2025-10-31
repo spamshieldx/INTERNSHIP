@@ -1,0 +1,5 @@
+{
+  "tests/test_ip_locator.py": true,
+  "tests/test_routes.py": true,
+  "tests/test_spam_filter.py": true
+}
